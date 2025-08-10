@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <section>
+        <form action="">
+            <h2>Mostrar Texto Ingresado</h2>
+            <input type="text" id="miInput" placeholder="Escribe algo aqui....">
+            <button type="button" onclick="saludar()" id="boton">Mostrar resultado</button>
+            <p id="resultado"></p>
+        </form>
+    </section>
+
+    <section>
+        <h2>calculadora</h2>
+        <form action="">
+            <input type="number" id="n1" placeholder="Ingresa un numero">
+            <input type="number" id="n2" placeholder="Ingresa un numero">
+            <select id="operacion">
+                <option value="sumar">Sumar</option>
+                <option value="Restar">Restar</option>
+                <option value="multiplicar">multiplicar</option>
+                <option value="Dividir">Dividir</option>
+            </select>
+            <button onclick="calcular()" type="button">Calcular</button>
+            <p id="resultadoCalculadora"></p>
+        </form>
+    </section>
+
+    <script src="funciones.js"></script>
+</body>
+</html>
